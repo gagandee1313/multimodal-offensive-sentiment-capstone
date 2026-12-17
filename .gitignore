@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+checkpoints/
+ckpts/
+*.pth
+*.pt
+final_data/
+*.mp4
+*.wav
+*.npy
+*.csv
